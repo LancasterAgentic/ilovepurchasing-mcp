@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ilovepurchasing": {
+      "type": "http",
+      "url": "https://api.ilovepurchasing.com/mcp"
+    }
+  }
+}

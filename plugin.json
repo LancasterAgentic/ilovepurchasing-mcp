@@ -1,0 +1,25 @@
+{
+  "name": "ilovepurchasing",
+  "displayName": "Inventory Management - ILP",
+  "version": "1.0.2",
+  "description": "Inventory Management For SMBs \u2014 demand forecasting, deterministic buy lists, and purchase orders across 79 native-PO ERP and inventory systems.",
+  "author": {
+    "name": "Lancaster Agentic LLC",
+    "url": "https://ilovepurchasing.com"
+  },
+  "homepage": "https://ilovepurchasing.com",
+  "repository": "https://github.com/LancasterAgentic/ilovepurchasing-mcp",
+  "license": "MIT",
+  "icon": "https://ilovepurchasing.com/logo.png",
+  "keywords": [
+    "mcp",
+    "inventory-management",
+    "purchasing",
+    "demand-forecasting",
+    "purchase-orders",
+    "erp",
+    "smb",
+    "supply-chain"
+  ],
+  "mcpServers": "./.mcp.json"
+}

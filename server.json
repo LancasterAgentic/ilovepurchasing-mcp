@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ilovepurchasing/mcp",
+  "title": "Inventory Management - ILP",
+  "description": "Inventory Management For SMBs. Demand forecasting, buy lists & POs across 79 ERPs.",
+  "version": "1.0.2",
+  "websiteUrl": "https://ilovepurchasing.com",
+  "repository": {
+    "url": "https://github.com/LancasterAgentic/ilovepurchasing-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://ilovepurchasing.com/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.ilovepurchasing.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "com.ilovepurchasing": {
+        "brand": "I Love Purchasing",
+        "operator": "Lancaster Agentic LLC",
+        "location": "Sarasota, FL, United States",
+        "category": "Business & Operations",
+        "auth": "OAuth 2.0 + PKCE + Dynamic Client Registration",
+        "supportUrl": "https://ilovepurchasing.com/support",
+        "privacyUrl": "https://ilovepurchasing.com/privacy",
+        "termsUrl": "https://ilovepurchasing.com/terms",
+        "supportEmail": "support@ilovepurchasing.com"
+      }
+    }
+  }
+}
