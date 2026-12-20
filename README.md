@@ -1,5 +1,7 @@
 # Inventory Management - ILP (I Love Purchasing MCP Server)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lancasteragentic-ilovepurchasing-mcp-c74db2a5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lancasteragentic-ilovepurchasing-mcp-c74db2a5)
+
 <p align="left">
   <img src="https://ilovepurchasing.com/logo.png" alt="I Love Purchasing Logo" width="72" height="72" />
 </p>
